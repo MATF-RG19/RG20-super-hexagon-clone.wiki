@@ -13,5 +13,5 @@ There are not screenshots in this faze.
 Main focus was just trying out the basic commands and running the file to see if it's going to have an output to the screen
 
 Current screen state:
-[Screenshot-2019-11-23-at-20-15-35.png](https://postimg.cc/dhQQRQWY)
+![Screenshot 1](https://postimg.cc/dhQQRQWY)
 
