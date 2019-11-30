@@ -15,3 +15,12 @@ Main focus was just trying out the basic commands and running the file to see if
 Current screen state:
 ![Screenshot 1](https://i.postimg.cc/7Z0Ckf0f/Screenshot-2019-11-23-at-20-15-35.png)
 
+## Week 3
+
+Main focus was on:
+ - Registering key input
+ - Drawing acutal Hexagon
+ - Making first version of the continous animation
+
+Current state of the program is a hexagon which can scale down to zero when a key is pressed. Screenshot:
+![Screenshot 1](https://i.postimg.cc/QMGMmTV9/Screenshot-2019-11-30-at-22-17-53.png)
