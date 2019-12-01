@@ -6,7 +6,7 @@ Game which will (hopefully) be implemented here is a simplified clone of the fam
 
 Main focus was setting up the makefile, since this project is going to implemented on OS X, some flags were different.
 
-There are not screenshots in this faze.
+There are not screenshots in this phase.
 
 ## Week 2 
 
