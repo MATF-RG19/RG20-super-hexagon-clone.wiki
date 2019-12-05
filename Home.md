@@ -19,8 +19,18 @@ Current screen state:
 
 Main focus was on:
  - Registering key input
- - Drawing acutal Hexagon
+ - Drawing actual Hexagon
  - Making first version of the continous animation
 
 Current state of the program is a hexagon which can scale down to zero when a key is pressed. Screenshot:
-![Screenshot 1](https://i.postimg.cc/QMGMmTV9/Screenshot-2019-11-30-at-22-17-53.png)
+![Screenshot 2](https://i.postimg.cc/QMGMmTV9/Screenshot-2019-11-30-at-22-17-53.png)
+
+## Week 4
+
+Main focus was on:
+ - Making an animation of a Hexagon
+ - Drawing multiple Hexagons
+ - Registering input for the translation and the rotation
+
+Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down. Screenshot:
+![Screenshot 3](https://i.postimg.cc/85nkNfSv/Screenshot-2019-12-05-at-18-36-16.png)
