@@ -31,6 +31,7 @@ Main focus was on:
  - Making an animation of a Hexagon
  - Drawing multiple Hexagons
  - Registering input for the translation and the rotation
+ - Slightly distorting FOV
 
 Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down. Screenshot:
 ![Screenshot 3](https://i.postimg.cc/85nkNfSv/Screenshot-2019-12-05-at-18-36-16.png)
