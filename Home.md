@@ -35,3 +35,13 @@ Main focus was on:
 
 Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down. Screenshot:
 ![Screenshot 3](https://i.postimg.cc/vHK9QC2K/Screenshot-2019-12-06-at-12-53-27.png)
+
+## Week 5
+Main focus was on:
+- Making hexagon regeneration
+- Refining hexagon rotation
+- Adding random edge removal
+- Adding first version of the agent
+
+Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down until they reach a certain point. After reaching that point hexagons are rescaled. Each hexagon has one edge randomly removed on each rescale in order to have pseudo-random obstacle generation. Also, there is an agent fixed in the middle of the screen. Main things left to be finished are more refined random edge removal (in order not to have impassable hexagons, if they are regenerated too close to each other) and implementation of the collision detection. Screenshot: 
+![Screenshot 1](https://i.postimg.cc/rwWbrQWQ/Screenshot-2019-12-15-at-23-38-28.png)
