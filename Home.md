@@ -43,7 +43,10 @@ Main focus was on:
 - Adding random edge removal
 - Adding first version of the agent
 
-Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down until they reach a certain point. After reaching that point hexagons are rescaled. Each hexagon has one edge randomly removed on each rescale in order to have pseudo-random obstacle generation. Also, there is an agent fixed in the middle of the screen. Main things left to be finished are more refined random edge removal (in order not to have impassable hexagons, if they are regenerated too close to each other) and implementation of the collision detection. Screenshot: 
+Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down until they reach a certain point. After reaching that point hexagons are rescaled. 
+Each hexagon has one edge randomly removed on each rescale in order to have pseudo-random obstacle generation. Also, there is an agent fixed in the middle of the screen. 
+
+Main things left to be finished are more refined random edge removal (in order not to have impassable hexagons, if they are regenerated too close to each other) and implementation of the collision detection. Screenshot: 
 ![Screenshot 1](https://i.postimg.cc/rwWbrQWQ/Screenshot-2019-12-15-at-23-38-28.png)
 
 ## Week 6
@@ -65,7 +68,7 @@ Random edge removal is working correctly and is not making the impassable hexago
 
 Score is represented as a number of hexagons you successfully passed until now (including the hexagons you collided with, if you have any lives left).
 
-Default light mode is flat, and that is done on purpose, since it gives a game nice pseudo-3D look. It can be changed to smooth from inside the game.
+Default light mode is flat, and that is done on purpose, since it gives the game a nice pseudo-3D look. It can be changed to smooth from inside the game.
 
 Screenshot (Gameplay): 
 ![Screenshot1](https://i.postimg.cc/sxLH2HCv/Screenshot-2019-12-28-at-11-57-36.png)
