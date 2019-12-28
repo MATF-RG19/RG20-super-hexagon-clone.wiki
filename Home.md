@@ -65,6 +65,8 @@ Random edge removal is working correctly and is not making the impassable hexago
 
 Score is represented as a number of hexagons you successfully passed until now (including the hexagons you collided with, if you have any lives left).
 
+Default light mode is flat, and that is done on purpose, since it gives a game nice pseudo-3D look. It can be changed to smooth from inside the game.
+
 Screenshot (Gameplay): 
 ![Screenshot1](https://i.postimg.cc/sxLH2HCv/Screenshot-2019-12-28-at-11-57-36.png)
 
