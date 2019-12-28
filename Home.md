@@ -59,11 +59,14 @@ Current state of the program is a finished game where you have 3 lives, and the 
 
 Textures were used to implement the Game Over screen, and to color the agent. Other objects were colored using [this](https://www.schemecolor.com/pastel-infinity-stones.php) color palette. 
 
-Code which is used to work with textures is mostly reused code from faculty classes. See [this link](http://www.matf.bg.ac.rs/p/rastko-djordjevic/cas/2805/cas-7/) for more info.
+Code which is used for managing the textures is mostly reused code from faculty classes. See [this link](http://www.matf.bg.ac.rs/p/rastko-djordjevic/cas/2805/cas-7/) for more info.
 
-Random edge removal is working correctly and is not making the impassable hexagons. But there are some situations where passing the hexagons could prove difficult, most likely because they are at the minimum safe distance and the openings are to far apart. 
+Random edge removal is working correctly and is not making the impassable hexagons. But there are some situations where passing the hexagons could prove difficult, most likely because they are at the minimum safe distance and the openings are too far apart. 
 
 Score is represented as a number of hexagons you successfully passed until now (including the hexagons you collided with, if you have any lives left).
+
+Screenshot (gameplay): 
+[Screenshot1](https://i.postimg.cc/sxLH2HCv/Screenshot-2019-12-28-at-11-57-36.png)
 
 
  
