@@ -45,3 +45,26 @@ Main focus was on:
 
 Current state of the program is a screen with multiple hexagons which can be rotated left or right depending on the key input, and are slowly being scaled down until they reach a certain point. After reaching that point hexagons are rescaled. Each hexagon has one edge randomly removed on each rescale in order to have pseudo-random obstacle generation. Also, there is an agent fixed in the middle of the screen. Main things left to be finished are more refined random edge removal (in order not to have impassable hexagons, if they are regenerated too close to each other) and implementation of the collision detection. Screenshot: 
 ![Screenshot 1](https://i.postimg.cc/rwWbrQWQ/Screenshot-2019-12-15-at-23-38-28.png)
+
+## Week 6
+Main focus was on:
+- Improving edge removal
+- Implementation collision detection
+- Addition of the textures
+- Addition of the text display
+- Code refactoring
+- Bug fixes
+
+Current state of the program is a finished game where you have 3 lives, and the goal is to stay alive as long as possible. After you lose, proper Game Over screen is displayed.
+
+Textures were used to implement the Game Over screen, and to color the agent. Other objects were colored using [this](https://www.schemecolor.com/pastel-infinity-stones.php) color palette. 
+
+Code which is used to work with textures is mostly reused code from faculty classes. See [this link](http://www.matf.bg.ac.rs/p/rastko-djordjevic/cas/2805/cas-7/) for more info.
+
+Random edge removal is working correctly and is not making the impassable hexagons. But there are some situations where passing the hexagons could prove difficult, most likely because they are at the minimum safe distance and the openings are to far apart. 
+
+Score is represented as a number of hexagons you successfully passed until now (including the hexagons you collided with, if you have any lives left).
+
+
+ 
+
