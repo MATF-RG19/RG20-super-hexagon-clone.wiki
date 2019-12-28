@@ -65,9 +65,11 @@ Random edge removal is working correctly and is not making the impassable hexago
 
 Score is represented as a number of hexagons you successfully passed until now (including the hexagons you collided with, if you have any lives left).
 
-Screenshot (gameplay): 
+Screenshot (Gameplay): 
 ![Screenshot1](https://i.postimg.cc/sxLH2HCv/Screenshot-2019-12-28-at-11-57-36.png)
 
+Screenshot (Gameplay): 
+![Screenshot1](https://i.postimg.cc/hGFjmK10/Screenshot-2019-12-28-at-12-00-49.png)
 
- 
-
+Screenshot (Game Over):
+![Screenshot1](https://i.postimg.cc/D0mFDNcZ/Screenshot-2019-12-28-at-12-01-40.png)
